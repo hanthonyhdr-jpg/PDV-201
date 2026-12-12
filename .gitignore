@@ -1,0 +1,13 @@
+# Builds, caches e dependencias
+.gradle/
+build/
+out/
+.idea/
+local.properties
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+session_config.json
